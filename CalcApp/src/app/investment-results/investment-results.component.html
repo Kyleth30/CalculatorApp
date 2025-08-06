@@ -1,0 +1,25 @@
+<table @for (let row of result; track row.year)>
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Investment Value</th>
+      <th>Interest (year)</th>
+      <th>Total Interest</th>
+      <th>Invested Capital</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>{{ row.year }}</td>
+      <!-- Year value -->
+      <td>{{ row.investmentValue }}</td>
+      <!-- Investment value -->
+      <td>{{ row.interestYear }}</td>
+      <!-- Interest earned this year -->
+      <td>{{ row.totalInterest }}</td>
+      <!-- Cumulative interest -->
+      <td>{{ row.investedCapital }}</td>
+      <!-- Total invested capital -->
+    </tr>
+  </tbody>
+</table>
